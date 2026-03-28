@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(cd:*)",
+      "Bash(powershell -Command \"$content = Get-Content 'C:\\\\Users\\\\gabom\\\\Documents\\\\grove\\\\lib\\\\features\\\\analytics\\\\screens\\\\analytics_screen.dart'; $truncated = $content | Select-Object -First 962; [System.IO.File]::WriteAllLines\\('C:\\\\Users\\\\gabom\\\\Documents\\\\grove\\\\lib\\\\features\\\\analytics\\\\screens\\\\analytics_screen.dart', $truncated\\)\")",
+      "Bash(powershell -Command \"$path = 'C:\\\\Users\\\\gabom\\\\Documents\\\\grove\\\\lib\\\\features\\\\analytics\\\\screens\\\\analytics_screen.dart'; $content = [System.IO.File]::ReadAllLines\\($path\\); $truncated = $content[0..961]; [System.IO.File]::WriteAllLines\\($path, $truncated\\)\")",
+      "Bash(python3:*)"
+    ]
+  }
+}
