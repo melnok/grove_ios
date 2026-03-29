@@ -3,7 +3,6 @@ import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../core/theme/grove_colors.dart';
-import '../services/sound_service.dart';
 
 class GroveNavBar extends StatefulWidget {
   final int currentIndex;
@@ -52,7 +51,6 @@ class _GroveNavBarState extends State<GroveNavBar> {
                       item: _items[i],
                       selected: widget.currentIndex == i,
                       onTap: () {
-                        SoundService().playTap();
                         HapticFeedback.lightImpact();
                         widget.onTap(i);
                       },

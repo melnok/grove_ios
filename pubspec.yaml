@@ -13,7 +13,6 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter_animate: ^4.5.0
   flutter_svg: ^2.0.10
-  audioplayers: ^6.0.0
   hive: ^2.2.3
   hive_flutter: ^1.1.0
   google_fonts: ^6.2.1
@@ -32,4 +31,3 @@ flutter:
 
   assets:
     - assets/icons/
-    - assets/sounds/

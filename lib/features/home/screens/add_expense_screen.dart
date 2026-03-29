@@ -9,7 +9,6 @@ import '../../../core/theme/grove_colors.dart';
 import '../../../models/transaction.dart';
 import '../../../models/expense_category.dart';
 import '../../../services/hive_service.dart';
-import '../../../services/sound_service.dart';
 import '../../../widgets/category_icon.dart';
 
 // Maps add-screen type to the model's TransactionType
@@ -103,7 +102,6 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
 
     try {
       await widget.hive.addTransaction(tx);
-      SoundService().playCoin();
       HapticFeedback.mediumImpact();
       if (!mounted) return;
       _showLeafExplosion(onDone: () {
